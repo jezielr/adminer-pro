@@ -10,4 +10,6 @@ Este proyecto utiliza las referencias y carpetas oficiales de adminer (https://h
 
 ## Instalación Rápida
 1. Clona este repositorio.
+2. Descargar el css de la página oficial https://www.adminer.org/en/
+3. Ejemplo: https://raw.githubusercontent.com/arcs-/Adminer-Material-Theme/master/adminer.css
 2. docker compose up -d
